@@ -18,6 +18,10 @@
 
     pintarDias(d.fechaInicio, d.fechaFin);
     pintarLista(d.loQueMeLlevo || []);
+    if (d.collage) {
+      $('#collage').hidden = false;
+      $('#collageImg').src = d.collage;
+    }
     pintarVideo(d.video);
     pintarCierre(d.cierre || {});
     $('#credito').textContent = (d.musica && d.musica.credito) || '';
@@ -82,6 +86,14 @@
     audio.src = m.archivo;
     audio.volume = 0.55;
     btn.hidden = false;
+    var video = $('#videoEl');
+    if (video) video.addEventListener('play', function () {
+      if (!audio.paused) {
+        audio.pause();
+        btn.setAttribute('aria-pressed', 'false');
+        btn.setAttribute('aria-label', 'Reproducir música');
+      }
+    });
     btn.addEventListener('click', function () {
       if (audio.paused) {
         audio.play().then(function () {

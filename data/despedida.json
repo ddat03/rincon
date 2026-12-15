@@ -27,8 +27,11 @@
     "firma": "Diego"
   },
 
+  "collage": "recuerdos/collage.webp",
+
   "video": {
-    "archivo": "",
+    "archivo": "recuerdos/video.mp4",
+    "poster": "recuerdos/portada-video.jpg",
     "titulo": "Un pequeño recuerdo"
   },
 
