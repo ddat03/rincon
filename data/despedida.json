@@ -1,0 +1,42 @@
+{
+  "nombre": "Alison",
+  "titulo": "Gracias por todo",
+  "intro": "Este rincón lo hice para contarte nuestra historia. Hoy lo uso para algo más sencillo: darte las gracias.",
+  "fechaInicio": "2024-11-09",
+  "fechaFin": "2026-12-14",
+  "etiquetaDias": "días que voy a agradecer siempre",
+
+  "tituloLista": "Lo que me llevo",
+  "loQueMeLlevo": [
+    { "icono": "✦", "texto": "Aquella Mama Negra en Salcedo, donde todo empezó." },
+    { "icono": "✦", "texto": "Caminar de tu mano por el Centro Histórico de Quito. Sigue siendo mi lugar favorito." },
+    { "icono": "✦", "texto": "Las ganas de conocer lugares que me contagiaste: lagunas, haciendas, desfiles y mucha carretera." },
+    { "icono": "✦", "texto": "Tu fe en mí, y tu velita del Quinche." },
+    { "icono": "✦", "texto": "Tu forma de hacer planes y de querer en grande." },
+    { "icono": "✦", "texto": "Que te sumaras a los planes con mis amigos, aunque a veces te sacaran de quicio." },
+    { "icono": "✦", "texto": "Tu sonrisa, y decir «obvio» cada vez que me preguntabas si estabas guapa." },
+    { "icono": "✦", "texto": "Las ganas de ser mejor persona. Eso lo aprendí contigo." }
+  ],
+
+  "cierre": {
+    "parrafos": [
+      "No todo lo que termina se pierde. Lo que vivimos fue real, y lo guardo con cariño.",
+      "Te deseo lo más bonito: que sigas siendo la mujer que hace planes, que ama mucho y que hace mejores a quienes tiene cerca.",
+      "Gracias por todo, de verdad."
+    ],
+    "firma": "Diego"
+  },
+
+  "video": {
+    "archivo": "",
+    "titulo": "Un pequeño recuerdo"
+  },
+
+  "musica": {
+    "archivo": "musica/cancion.mp3",
+    "credito": "Música: \"Touching Story\", Kevin MacLeod (incompetech.com) · CC BY 4.0"
+  },
+
+  "firmaAutor": "Creado por Diego Aleman",
+  "version": "v2.0"
+}
