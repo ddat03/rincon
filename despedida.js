@@ -18,6 +18,17 @@
 
     pintarDias(d.fechaInicio, d.fechaFin);
     pintarLista(d.loQueMeLlevo || []);
+    if (d.notaLista) $('#notaLista').textContent = d.notaLista;
+    if (d.despedida && d.despedida.parrafos) {
+      $('#despedida').hidden = false;
+      $('#despedidaTitulo').textContent = d.despedida.titulo || '';
+      d.despedida.parrafos.forEach(function (t) {
+        var p = document.createElement('p');
+        p.className = 'revela';
+        p.textContent = t;
+        $('#despedidaTexto').appendChild(p);
+      });
+    }
     if (d.collage) {
       $('#collage').hidden = false;
       $('#collageImg').src = d.collage;
